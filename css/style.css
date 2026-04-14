@@ -3,3 +3,12 @@
     padding: 0px;
     font-family: "Lucida Sans";
 }
+
+#divgeral{
+    width: 550px;
+    min-width:  600px;
+    margin: auto;
+    padding: 20px;
+    background-color: rgb(177, 143, 209);
+    border-radius: 10px;
+}
