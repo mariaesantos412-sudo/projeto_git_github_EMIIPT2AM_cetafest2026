@@ -12,3 +12,23 @@
     background-color: rgb(177, 143, 209);
     border-radius: 10px;
 }
+
+h1, h2{
+    padding: 20px 0px;
+    text-align: center;
+}
+
+ul li{
+    margin: 0px 20px;
+}
+
+hr{
+    margin: 20px 0px;
+}
+
+form{
+    margin: 20px 0px;
+    background-color: aliceblue;
+    padding: 15px;
+    border-radius: 10px;
+}
